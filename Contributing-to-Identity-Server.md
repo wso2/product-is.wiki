@@ -20,7 +20,7 @@ Topics that are going to cover
 * Mostly  used Repos
 * Why we use Versions and tags
 * rEx tool
-Reference to rEx - https://github.com/prabath/wso2is-repo-explorer
+* Reference to rEx - https://github.com/prabath/wso2is-repo-explorer
 
 	https://wso2.github.io/github-repositories.html
 http://soatutorials.blogspot.com/2015/02/simple-tutorial-to-work-with-wso2-git.html

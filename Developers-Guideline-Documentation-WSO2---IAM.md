@@ -1,4 +1,3 @@
-# Developers Guideline Documentation WSO2 - IAM
 
 * [How to find codes (Repository structure)](#how-to-find-codes)
 * [Best Practices in Coding](#best-practices-in-coding)

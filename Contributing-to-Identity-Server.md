@@ -1,16 +1,14 @@
 # Developers Guideline Documentation WSO2 - IAM
 
-* [Contributes to IAM](#contributes-to-IAM)
 * [How to find codes (Repository structure)](#how-to-find-codes)
 * [Best Practices in Coding](#best-practices-in-coding)
 * [How to configure WSO2 code style template](#how-to-configure-wso2-code-style-template)
 * [Useful  IntelliJ IDEA plugins](#useful-intellij-idea-plugins)
 * [Coding process](#coding-process)
+* [Connectors](#connectors)
 * [How to publish your connector in WSO2 connector store](#How-to-publish-your-connector-in-WSO2-connector-store)
 * [How to raise issues](#how-to-raise-issues)
 
-## Contributes to IAM
-    Working in progress .......
 ## How to find codes
      Working in progress .......
 
@@ -433,6 +431,9 @@ Refference -
 https://wso2.github.io/
 https://github.com/wso2/wso2.github.io/blob/master/documentation-guidelines.md
 
+## Connectors
+
+    Working in progress .......
 
 ## How to raise issues
 

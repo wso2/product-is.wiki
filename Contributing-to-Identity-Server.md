@@ -401,13 +401,6 @@ Step 03
 
 Restart the Intellij IDEA
 
-## How to publish your connector in WSO2 connector store.
-
-After you have written your connector you can add it in to the WSO2 connector store
-You can follow the following documentation for that purpose. 
-
-https://docs.google.com/document/d/1UzxEl9izdlNRLtZ3Jqx3eQUuK9Fn6mQUsC_ulUKKmeU/edit#heading=h.5fr3in8a5ms7
-
 ## Useful IntelliJ IDEA plugins
 
 **SonarLint** - SonarLint is an IDE extension that helps you detect and fix quality issues as you write code. Like a spell checker, SonarLint squiggles flaws so they can be fixed before committing code. You can get it directly from the IntelliJ IDEA Plugin Repository
@@ -435,11 +428,18 @@ https://github.com/wso2/wso2.github.io/blob/master/documentation-guidelines.md
 
     Working in progress .......
 
+## How to publish your connector in WSO2 connector store.
+
+After you have written your connector you can add it in to the WSO2 connector store
+You can follow the following documentation for that purpose. 
+
+https://docs.google.com/document/d/1UzxEl9izdlNRLtZ3Jqx3eQUuK9Fn6mQUsC_ulUKKmeU/edit#heading=h.5fr3in8a5ms7
+
 ## How to raise issues
 
     Working in progress .......
 
-* Topics that are going to cover
+ Topics that are going to cover
 * How to raise issues
 * How to report a security issue
 

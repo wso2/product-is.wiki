@@ -1,11 +1,16 @@
+# Developers Guideline Documentation WSO2 - IAM
 
+* [Contributes to IAM](#contributes-to-IAM)
 * [How to find codes (Repository structure)](#how-to-find-codes)
 * [Best Practices in Coding](#best-practices-in-coding)
 * [How to configure WSO2 code style template](#how-to-configure-wso2-code-style-template)
-* [Useful  IntelliJ IDEA plugins](#Useful-IntelliJ-IDEA-plugins)
+* [Useful  IntelliJ IDEA plugins](#useful-intellij-idea-plugins)
+* [Coding process](#coding-process)
 * [How to publish your connector in WSO2 connector store](#How-to-publish-your-connector-in-WSO2-connector-store)
+* [How to raise issues](#how-to-raise-issues)
 
-
+## Contributes to IAM
+    Working in progress .......
 ## How to find codes
      Working in progress .......
 
@@ -20,7 +25,7 @@ Topics that are going to cover
 * Mostly  used Repos
 * Why we use Versions and tags
 * rEx tool
-* Reference to rEx - https://github.com/prabath/wso2is-repo-explorer
+Reference to rEx - https://github.com/prabath/wso2is-repo-explorer
 
 	https://wso2.github.io/github-repositories.html
 http://soatutorials.blogspot.com/2015/02/simple-tutorial-to-work-with-wso2-git.html
@@ -411,4 +416,30 @@ https://docs.google.com/document/d/1UzxEl9izdlNRLtZ3Jqx3eQUuK9Fn6mQUsC_ulUKKmeU/
 
 
 **The FindBugs** - Provides static byte code analysis to look for bugs in Java code from within IntelliJ IDEA. FindBugs is a defect detection tool for Java that uses static analysis to look for more than 200 bug patterns, such as null pointer dereferences, infinite recursive loops, bad uses of the Java libraries and deadlocks. FindBugs can identify hundreds of serious defects in large applications (typically about 1 defect per 1000-2000 lines of non-commenting source statements)
+
+## Coding process
+
+    Working in progress .......
+
+Topics that are going to cover 
+
+* Code, 
+* Write Test cases, 
+* How to patch and test the changes
+* Document
+* How to submit PR
+
+Refference - 
+https://wso2.github.io/
+https://github.com/wso2/wso2.github.io/blob/master/documentation-guidelines.md
+
+
+## How to raise issues
+
+    Working in progress .......
+
+* Topics that are going to cover
+* How to raise issues
+* How to report a security issue
+
 

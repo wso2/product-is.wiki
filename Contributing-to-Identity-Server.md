@@ -19,7 +19,6 @@ Topics that are going to cover
 * The product maintains the source code under two GitHub organizations: wso2 and wso2-extensions. 
 
 * Describe wso2 and wso2-extensions. 
-* Mostly  used Repos
 * Why we use Versions and tags
 * rEx tool
 Reference to rEx - https://github.com/prabath/wso2is-repo-explorer

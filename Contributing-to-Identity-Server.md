@@ -439,6 +439,9 @@ https://docs.google.com/document/d/1UzxEl9izdlNRLtZ3Jqx3eQUuK9Fn6mQUsC_ulUKKmeU/
 
  Topics that are going to cover
 * How to raise issues
+
+WSO2 has a public [bug-tracking](https://wso2.org/jira/secure/BrowseProjects.jspa#all) system that you can use to report issues, submit enhancement requests, and track and comment on issues. You can also use this system to report issues related to [WSO2 product documentation](http://docs.wso2.com/) . If you find a bug, first search the dev mailing list to see if someone has faced the same issue, and also check the bug-tracking system. If you can't find any information on the issue, create an issue in the bug-tracking system with as much information as possible, including the product version you were using, how to reproduce the issue, etc.
+
 * How to report a security issue
 
 The WSO2 security team welcomes contributions from our user community, developers, and security researchers to reinforce our product security. If you find a security vulnerabilities, we strongly encourage you to report them to our private security mailing list [security@wso2.com](mailto:security@wso2.com) before disclosing them in any public forums. The security team will be more than happy to assist you in such efforts. For more information on vulnerabilities and how they are handled, visit [https://wso2.com/security](https://wso2.com/security).

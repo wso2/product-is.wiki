@@ -426,6 +426,8 @@ https://github.com/wso2/wso2.github.io/blob/master/documentation-guidelines.md
 
     Working in progress .......
 
+https://docs.wso2.com/display/ISCONNECTORS/Creating+a+Third+Party+Authenticator+or+Connector+and+Publishing+in+WSO2+Store
+
 ## How to publish your connector in WSO2 connector store.
 
 After you have written your connector you can add it in to the WSO2 connector store

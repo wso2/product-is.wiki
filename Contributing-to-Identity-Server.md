@@ -441,4 +441,6 @@ https://docs.google.com/document/d/1UzxEl9izdlNRLtZ3Jqx3eQUuK9Fn6mQUsC_ulUKKmeU/
 * How to raise issues
 * How to report a security issue
 
+The WSO2 security team welcomes contributions from our user community, developers, and security researchers to reinforce our product security. If you find a security vulnerabilities, we strongly encourage you to report them to our private security mailing list [security@wso2.com](mailto:security@wso2.com) before disclosing them in any public forums. The security team will be more than happy to assist you in such efforts. For more information on vulnerabilities and how they are handled, visit [https://wso2.com/security](https://wso2.com/security).
+
 

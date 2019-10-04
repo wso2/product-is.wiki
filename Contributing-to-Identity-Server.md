@@ -4,6 +4,7 @@
 * [How to configure WSO2 code style template](#how-to-configure-wso2-code-style-template)
 * [Useful  IntelliJ IDEA plugins](#useful-intellij-idea-plugins)
 * [Coding process](#coding-process)
+* [Customizing WSO2 Log Files](#customizing-wso2-log-files)
 * [Connectors](#connectors)
 * [How to publish your connector in WSO2 connector store](#How-to-publish-your-connector-in-WSO2-connector-store)
 * [How to raise issues](#how-to-raise-issues)
@@ -428,6 +429,12 @@ Topics that are going to cover
 Refference - 
 https://wso2.github.io/
 https://github.com/wso2/wso2.github.io/blob/master/documentation-guidelines.md
+
+## Customizing WSO2 Log Files
+
+Please refer below medium post for to get better understanding on how to Customizing WSO2 Log Files
+
+https://medium.com/@pamodaaw/customizing-wso2-log-files-a338139620fe
 
 ## Connectors
 

@@ -7,6 +7,8 @@
 * [Connectors](#connectors)
 * [How to publish your connector in WSO2 connector store](#How-to-publish-your-connector-in-WSO2-connector-store)
 * [How to raise issues](#how-to-raise-issues)
+* [Code review guidelines](#code-review-guidelines)
+
 
 ## How to find codes
      Working in progress .......
@@ -447,5 +449,40 @@ WSO2 has a public [bug-tracking](https://wso2.org/jira/secure/BrowseProjects.jsp
 * How to report a security issue
 
 The WSO2 security team welcomes contributions from our user community, developers, and security researchers to reinforce our product security. If you find a security vulnerabilities, we strongly encourage you to report them to our private security mailing list [security@wso2.com](mailto:security@wso2.com) before disclosing them in any public forums. The security team will be more than happy to assist you in such efforts. For more information on vulnerabilities and how they are handled, visit [https://wso2.com/security](https://wso2.com/security).
+
+## Code review guidelines
+
+### Pre-conditions
+Make sure the IDE is configured properly according to WSO2 code style by looking at the PR, if not don’t spend time for further reviewing, instead help to correct the root cause.  Following are some of the hints that can be used to check whether IDE is configured or not.
+
+For Java code
+* Size of the line. 
+* Availability of license header. 
+* Format of the  license header. 
+* Format of the method signature and exception handling style.  
+ 
+Checklist for 5 mins sanity test
+
+The objective of this checklist is to enhance productivity of  the code review process detecting very basic and obvious mistakes within 5 minutes time. 
+
+* Code without adequate level of test cases (unless a valid reason is provided )  
+* Catching/throwing/handling java.lang.Exception without commenting the reason. 
+* Non descriptive class comment. 
+* No API comments in public APIs 
+* Magic numbers/values exists in the code instead of proper constants. 
+* Long methods exists in the code ( in average 25 lines and maximum 40 lines). 
+* Duplicate code segments found in the code. 
+* Debug logs are not sufficient and/or doesn’t provide context information.
+* Deprecating without providing a link to new implementation or reason for removal
+
+Checklist for detailed review  
+
+The objective of this checklist is to make a final call about whether the PR should be merged or need to be reviewed again.  
+
+* Unclear algorithms in the code.
+* Use of “public” field. 
+* Modifiable collection exists.  
+* Improper naming  of APIs
+
 
 

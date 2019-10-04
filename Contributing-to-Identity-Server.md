@@ -453,7 +453,7 @@ The WSO2 security team welcomes contributions from our user community, developer
 ## Code review guidelines
 
 ### Pre-conditions
-Make sure the IDE is configured properly according to WSO2 code style by looking at the PR, if not don’t spend time for further reviewing, instead help to correct the root cause.  Following are some of the hints that can be used to check whether IDE is configured or not.
+Make sure the IDE is configured properly according to WSO2 code style by looking at the PR, and if not help to configure IDEA properly .  Following are some of the hints that can be used to check whether IDE is configured or not.
 
 For Java code
 * Size of the line. 

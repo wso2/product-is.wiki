@@ -378,6 +378,11 @@ myMethod((byte) aNum, (Object) x);
 myFunc((int) (cp + 5), ((int) (i + 3)) + 1);
 
 ```
+Note -
+Better to have whitespace when you print an error message, so can identify the error message and exception clearly.
+log.error("Could not get the Datagram responsePacket ", ioe);
+
+
 ## How to configure WSO2 code style template
 
 Wso2 has created a code style template for apply Best Practices easily.But the best way to coding is to follow the best practices rules while you are coding.

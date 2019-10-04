@@ -470,7 +470,7 @@ The objective of this checklist is to enhance productivity of  the code review p
 * Non descriptive class comment. 
 * No API comments in public APIs 
 * Magic numbers/values exists in the code instead of proper constants. 
-* Long methods exists in the code ( in average 25 lines and maximum 40 lines). 
+* Long methods, long classes, long and complex blocks exists in the code ( in average 25 lines and maximum 40 lines). 
 * Duplicate code segments found in the code. 
 * Debug logs are not sufficient and/or doesn’t provide context information.
 * Deprecating without providing a link to new implementation or reason for removal

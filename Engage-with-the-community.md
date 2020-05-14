@@ -1,0 +1,5 @@
+If you have any questions regarding the product, you can join our [Slack workspace(wso2is.slack.com)](https://join.slack.com/t/wso2is/shared_invite/enQtNzk0MTI1OTg5NjM1LTllODZiMTYzMmY0YzljYjdhZGExZWVkZDUxOWVjZDJkZGIzNTE1NDllYWFhM2MyOGFjMDlkYzJjODJhOWQ4YjE) and ask your question in the **#users** channel, or raise your question in [StackOverflow](http://stackoverflow.com/questions/tagged/wso2is) with the tag `wso2is`.
+ 
+Join our mailing list and correspond with the developers directly. We also encourage you to take part in discussions related to the product in the architecture mailing list.
+* Developer list: dev@wso2.org ([subscribe](mailto:dev-request@wso2.org?subject=subscribe)), iam-dev@wso2.org ([subscribe](mailto:iam-dev-request@wso2.org?subject=subscribe)) 
+* Architecture list: architecture@wso2.org ([subscribe](mailto:architecture-request@wso2.org?subject=subscribe))

@@ -398,13 +398,15 @@ log.error("Could not get the Datagram responsePacket ", ioe);
 ## How to configure WSO2 code style template
 
 Wso2 has created a code style template for apply Best Practices easily.But the best way to coding is to follow the best practices rules while you are coding.
-Following steps shows how to configure wso2 code style template with intellij IDEA .
+The following steps show how to configure wso2 code style template with IntelliJ IDEA.
 
 Step 01
 
-Download the WSO2 code style template 
+Download the WSO2 code style template from 
 
-https://sites.google.com/a/wso2.com/engineering/Home/masteringintellijidea/wso2-codestyle.xml?attredirects=0&d=1
+https://raw.githubusercontent.com/wso2/product-is/master/docs/wso2_codestyle.xml
+
+and save it as `wso2_codestyle.xml`
 
 Step 02
 

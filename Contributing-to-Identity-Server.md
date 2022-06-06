@@ -412,7 +412,7 @@ Step 02
 
 In the intellij IDEA go to the IntelliJ IDEA > Preferences > Code Style > Scheme 
 
-000000000  IMAGE 00000000000
+<img width="500" alt="wso2_codestyle" src="https://user-images.githubusercontent.com/13478571/172107264-ac01b880-9551-49ea-80d1-c611fa11bb28.png">
 
 Select Import Scheme > Intellij IDEA code style XML and select wso2-codestyle from the download folder 
 

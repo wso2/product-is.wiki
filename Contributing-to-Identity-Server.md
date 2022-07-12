@@ -80,7 +80,7 @@ Ex 2.
 For the components developed privately, the following copyright comment is used.
 ```
 /*
- * Copyright (c) 2020, WSO2 LLC. (http://www.wso2.com). All Rights Reserved.
+ * Copyright (c) 2022, WSO2 LLC. (http://www.wso2.com). All Rights Reserved.
  *
  * This software is the property of WSO2 Inc. and its suppliers, if any.
  * Dissemination of any information or reproduction of any material contained
